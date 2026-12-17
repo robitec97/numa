@@ -3622,7 +3622,102 @@
    "superstar_hint": 84,
    "created_utc": "2026-12-16T01:25:13+00:00",
    "prev": "99d4e929ca65217a9783698cde79fa57ddded5ac46b6737b8fa4a87418df2da4",
-   "hash": "2616cf48e0107488119e0270955b1159f09a139a87308537a340a222431327f4"
+   "hash": "2616cf48e0107488119e0270955b1159f09a139a87308537a340a222431327f4",
+   "result": {
+    "date": "2026-12-17",
+    "numbers": [
+     10,
+     38,
+     41,
+     51,
+     55,
+     60
+    ],
+    "jolly": 39,
+    "superstar": 9,
+    "hits": {
+     "numa": 0,
+     "ensemble": 0,
+     "gbm": 0,
+     "caldi": 2,
+     "ritardatari": 0,
+     "caso": 1
+    },
+    "prize": {
+     "numa": 0.0,
+     "ensemble": 0.0,
+     "gbm": 0.0,
+     "caldi": 5.849978513896183,
+     "ritardatari": 0.0,
+     "caso": 0.0
+    }
+   }
+  },
+  {
+   "target_date": "2026-12-18",
+   "sales_close": "2026-12-18T18:30:00+00:00",
+   "history_end": "2026-12-17",
+   "history_draws": 4320,
+   "data_sha256": "c0839d45562cc50fb2e66943e04eb07ee73c142379122d2d4935e600daf493e4",
+   "code_version": "fd78e7b1f9829183",
+   "picks": {
+    "numa": [
+     34,
+     35,
+     43,
+     56,
+     79,
+     85
+    ],
+    "ensemble": [
+     12,
+     38,
+     40,
+     58,
+     72,
+     78
+    ],
+    "gbm": [
+     13,
+     18,
+     81,
+     83,
+     84,
+     85
+    ],
+    "caldi": [
+     28,
+     41,
+     50,
+     55,
+     56,
+     85
+    ],
+    "ritardatari": [
+     6,
+     8,
+     9,
+     15,
+     31,
+     36
+    ],
+    "caso": [
+     9,
+     17,
+     29,
+     44,
+     86,
+     88
+    ]
+   },
+   "info": {
+    "numa_popularity": -0.7507,
+    "ensemble_weight": 0.0
+   },
+   "superstar_hint": 80,
+   "created_utc": "2026-12-17T23:04:26+00:00",
+   "prev": "2616cf48e0107488119e0270955b1159f09a139a87308537a340a222431327f4",
+   "hash": "7fb5a1f4a15646c99f409ad7d332dfd2516a69dd31dc88196bd37980ae1a364f"
   }
  ]
 }
